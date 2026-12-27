@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "braidlz"
+version = "0.1.0"
+description = "Adaptive lossless compression loom: LZ77 × RLE × canonical Huffman, with a zero-dependency Python CLI and offline workbench."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "passlife02" }]
+keywords = ["compression", "lz77", "huffman", "rle", "visualization", "stdlib"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: System :: Archiving :: Compression",
+]
+dependencies = []
+
+[project.scripts]
+braidlz = "braidlz.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/passlife02/braidlz"
+
+[tool.setuptools.packages.find]
+include = ["braidlz*"]
